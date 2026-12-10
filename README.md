@@ -13,4 +13,4 @@ Created a program that allows users to search for a student's grades, add a new 
 ## 3. Hero Builder Part 2
 Extended a hero-building program that allows users to create a character, validate their name, ID, and email, and save their information to a text file for future use.
 
-The Hero Builder Part 2 assignment was the most surprising/interesting to me because I was really curious about the validation requirements since it is really important in the real world.
+The Hero Builder Part 2 assignment was the most surprising/interesting to me because I was really curious about the validation requirements. Data validation is really important in the real world because it helps prevent errors and ensures that the user can trust the website. Learning how to implement data validation techniques in my program allowed me to better understand how it all works behind the scenes.

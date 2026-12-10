@@ -12,3 +12,5 @@ Description: A program that allows users to search for a student's grades, add a
 
 ## 3. Hero Builder Part 2
 Description: An extension of a hero-building program that allows users to create a character, validate their name, ID, and email, and save their information to a text file for future use.
+
+The Hero Builder Part 2 assignment was the most surprising/interesting to me because I was really curious about the validation requirements since it is really important in the real world.
